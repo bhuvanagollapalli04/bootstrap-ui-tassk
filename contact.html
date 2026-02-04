@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact | Bootstrap UI</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+  <div class="container">
+    <a class="navbar-brand" href="#">UI Task</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container my-5" style="max-width:600px;">
+  <h2 class="mb-3 text-center">Contact Us</h2>
+
+  <form onsubmit="showToast(); return false;">
+    <input type="text" class="form-control mb-3" placeholder="Your Name" required>
+    <input type="email" class="form-control mb-3" placeholder="Your Email" required>
+    <textarea class="form-control mb-3" placeholder="Your Message" required></textarea>
+    <small class="text-muted">We will never share your information.</small>
+    <br><br>
+    <button class="btn btn-success w-100">Send Message</button>
+  </form>
+</div>
+
+<!-- Toast -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="successToast" class="toast">
+    <div class="toast-header">
+      <strong class="me-auto">Success</strong>
+      <button class="btn-close" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">
+      Your message has been sent successfully!
+    </div>
+  </div>
+</div>
+
+<script>
+  function showToast() {
+    var toast = new bootstrap.Toast(document.getElementById('successToast'));
+    toast.show();
+  }
+</script>
+
+<footer class="bg-dark text-white text-center p-4 mt-5">
+  <small>Bootstrap 5 UI Task</small>
+</footer>
+
+</body>
+</html>
